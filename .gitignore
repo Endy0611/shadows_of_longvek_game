@@ -24,3 +24,4 @@ Thumbs.db
 # the visual-comfort audit captures are ~60 MB of PNGs: regenerate with `npm run shots:fx`
 # (the numbers in screenshots/fx-audit/*/audit.json are kept)
 screenshots/fx-audit/**/*.png
+
