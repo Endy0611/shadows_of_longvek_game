@@ -1,0 +1,1867 @@
+{
+ "spawn-courtyard": {
+  "perf": {
+   "calls": 267,
+   "triangles": 303316,
+   "fps": 60
+  },
+  "all-on": {
+   "center": {
+    "mean": 70.39143642428809,
+    "std": 40.34156848488479
+   },
+   "idle": {
+    "mean": 3.48,
+    "bigShare": 0.1379
+   }
+  },
+  "no-grain": {
+   "center": {
+    "mean": 70.66588879398716,
+    "std": 45.26066978287493
+   },
+   "idle": {
+    "mean": 1.114,
+    "bigShare": 0.0248
+   }
+  },
+  "no-fringe": {
+   "center": {
+    "mean": 71.31252761203342,
+    "std": 40.473414008690874
+   }
+  },
+  "no-vignette": {
+   "center": {
+    "mean": 71.7260411370299,
+    "std": 40.73779138879545
+   }
+  },
+  "no-dom-layers": {
+   "center": {
+    "mean": 69.81031298777576,
+    "std": 44.454393872554924
+   },
+   "idle": {
+    "mean": 1.516,
+    "bigShare": 0.0357
+   }
+  },
+  "no-fog-sprites": {
+   "center": {
+    "mean": 65.49107049395191,
+    "std": 41.366736841306434
+   }
+  },
+  "no-ground-mist": {
+   "center": {
+    "mean": 73.0569035495122,
+    "std": 41.744591559187924
+   }
+  },
+  "no-particles": {
+   "center": {
+    "mean": 70.47279666282418,
+    "std": 38.98820894779745
+   }
+  },
+  "fog-0.022": {
+   "center": {
+    "mean": 74.1482718022287,
+    "std": 42.03555520131453
+   }
+  },
+  "all-off": {
+   "center": {
+    "mean": 59.189096763184885,
+    "std": 43.96134739064094
+   },
+   "idle": {
+    "mean": 1.296,
+    "bigShare": 0.042
+   }
+  }
+ },
+ "kuti-interior": {
+  "perf": {
+   "calls": 196,
+   "triangles": 251464,
+   "fps": 20
+  },
+  "all-on": {
+   "center": {
+    "mean": 70.79583589931242,
+    "std": 42.33160514346062
+   },
+   "idle": {
+    "mean": 3.421,
+    "bigShare": 0.1645
+   }
+  },
+  "no-grain": {
+   "center": {
+    "mean": 68.0656496004075,
+    "std": 47.027895043966076
+   },
+   "idle": {
+    "mean": 2.1,
+    "bigShare": 0.038
+   }
+  },
+  "no-fringe": {
+   "center": {
+    "mean": 62.37659210196407,
+    "std": 41.054075711124234
+   }
+  },
+  "no-vignette": {
+   "center": {
+    "mean": 65.00876639990415,
+    "std": 42.405694556330126
+   }
+  },
+  "no-dom-layers": {
+   "center": {
+    "mean": 60.339870834742584,
+    "std": 45.60862814093538
+   },
+   "idle": {
+    "mean": 1.793,
+    "bigShare": 0.0167
+   }
+  },
+  "no-fog-sprites": {
+   "center": {
+    "mean": 63.997305892375444,
+    "std": 42.62566723927704
+   }
+  },
+  "no-ground-mist": {
+   "center": {
+    "mean": 59.23170270934987,
+    "std": 40.35178876048387
+   }
+  },
+  "no-particles": {
+   "center": {
+    "mean": 63.43400538662767,
+    "std": 42.32032177601846
+   }
+  },
+  "fog-0.022": {
+   "center": {
+    "mean": 59.57861420893815,
+    "std": 40.35381950283411
+   }
+  },
+  "all-off": {
+   "center": {
+    "mean": 57.994550426740474,
+    "std": 44.227802903110266
+   },
+   "idle": {
+    "mean": 1.057,
+    "bigShare": 0.0037
+   }
+  }
+ },
+ "vihara-steps": {
+  "perf": {
+   "calls": 289,
+   "triangles": 345550,
+   "fps": 20
+  },
+  "all-on": {
+   "center": {
+    "mean": 47.07440032375139,
+    "std": 44.31485251959273
+   },
+   "idle": {
+    "mean": 2.663,
+    "bigShare": 0.117
+   }
+  },
+  "no-grain": {
+   "center": {
+    "mean": 41.80410608251414,
+    "std": 47.14236377978262
+   },
+   "idle": {
+    "mean": 0.538,
+    "bigShare": 0.0063
+   }
+  },
+  "no-fringe": {
+   "center": {
+    "mean": 44.60257848284697,
+    "std": 42.41792528604016
+   }
+  },
+  "no-vignette": {
+   "center": {
+    "mean": 47.536949279844656,
+    "std": 44.747786975787335
+   }
+  },
+  "no-dom-layers": {
+   "center": {
+    "mean": 42.963570962228424,
+    "std": 48.04352819413403
+   },
+   "idle": {
+    "mean": 1.058,
+    "bigShare": 0.0077
+   }
+  },
+  "no-fog-sprites": {
+   "center": {
+    "mean": 50.18360330107969,
+    "std": 46.566598239855985
+   }
+  },
+  "no-ground-mist": {
+   "center": {
+    "mean": 47.137211199726536,
+    "std": 44.16058534842437
+   }
+  },
+  "no-particles": {
+   "center": {
+    "mean": 48.90788091111681,
+    "std": 45.51669052937584
+   }
+  },
+  "fog-0.022": {
+   "center": {
+    "mean": 46.87760135326989,
+    "std": 43.565174377616344
+   }
+  },
+  "all-off": {
+   "center": {
+    "mean": 44.687520210277484,
+    "std": 48.99033412741815
+   },
+   "idle": {
+    "mean": 0.92,
+    "bigShare": 0.006
+   }
+  }
+ },
+ "dom": {
+  "fullViewport": [
+   {
+    "element": "div#app",
+    "position": "fixed",
+    "size": "1280x720",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none",
+    "display": "block"
+   },
+   {
+    "element": "div#ui-root",
+    "position": "fixed",
+    "size": "1280x720",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none",
+    "display": "block"
+   },
+   {
+    "element": "div.hud",
+    "position": "fixed",
+    "size": "1280x720",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none",
+    "display": "block"
+   },
+   {
+    "element": "div.hud-grain",
+    "position": "absolute",
+    "size": "1400x840",
+    "opacity": "0.07",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "hudgrain 0.9s infinite",
+    "display": "block"
+   },
+   {
+    "element": "div.hud-fringe",
+    "position": "absolute",
+    "size": "1280x720",
+    "opacity": "0.06",
+    "mixBlendMode": "screen",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none",
+    "display": "block"
+   },
+   {
+    "element": "div.hud-vignette",
+    "position": "absolute",
+    "size": "1280x720",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none",
+    "display": "block"
+   },
+   {
+    "element": "div.hud-danger",
+    "position": "absolute",
+    "size": "1280x720",
+    "opacity": "0",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none",
+    "display": "block"
+   },
+   {
+    "element": "div.hud-slit",
+    "position": "absolute",
+    "size": "1280x720",
+    "opacity": "0",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none",
+    "display": "block"
+   },
+   {
+    "element": "div.hud-flash",
+    "position": "absolute",
+    "size": "1280x720",
+    "opacity": "0",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none",
+    "display": "block"
+   }
+  ],
+  "canvasChain": [
+   {
+    "element": "canvas",
+    "filter": "none",
+    "backdropFilter": "none",
+    "opacity": "1"
+   },
+   {
+    "element": "div#app",
+    "filter": "none",
+    "backdropFilter": "none",
+    "opacity": "1"
+   },
+   {
+    "element": "body",
+    "filter": "none",
+    "backdropFilter": "none",
+    "opacity": "1"
+   },
+   {
+    "element": "html",
+    "filter": "none",
+    "backdropFilter": "none",
+    "opacity": "1"
+   }
+  ]
+ },
+ "webgl": {
+  "camera": {
+   "near": 0.05,
+   "far": 40,
+   "fov": 75
+  },
+  "renderer": {
+   "pixelRatio": 1,
+   "devicePixelRatio": 1,
+   "contextAntialias": true,
+   "toneMapping": 4,
+   "exposure": 1.05,
+   "shadowMapType": 1,
+   "maxAnisotropy": 16
+  },
+  "fogDensity": 0.045,
+  "transparentObjects": [
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "no",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 0.12,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "no",
+    "opacity": 0.645,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 0.1,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 0.58,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 0.58,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 0.3,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 1.41,
+    "visible": false,
+    "renderOrder": 0
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.05,
+    "radius": 55.74,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 0.55,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.025,
+    "radius": 3.29,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 0.8,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.09,
+    "radius": 0,
+    "visible": false,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.25,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.25,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "yes",
+    "opacity": 0.94,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.86,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.39,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 0.9,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.88,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.34,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.15,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.08,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.03,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.8,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.85,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 0.07,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.85,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 0.07,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": true,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.13,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.08,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 1.98,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 0.12,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.9,
+    "radius": 0,
+    "visible": false,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.5,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.85,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.6,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.99,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "sealGlow",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.599,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 1.13,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.71,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.5,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.64,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.71,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.5,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.64,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.71,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.5,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.64,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.18,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 2.12,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "net:wind",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 0.2,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 1.38,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "net:wind",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 0.2,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 1.38,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.9,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.08,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.9,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.08,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.42,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.42,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.42,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.42,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.42,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.42,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.42,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.42,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.25,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.35,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.25,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.35,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.25,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.35,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.25,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.35,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.25,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.35,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.18,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.8,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.1,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.8,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.1,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.8,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.1,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.8,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.1,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.8,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.1,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.8,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.1,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.3,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.35,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "net",
+    "material": "MeshStandardMaterial",
+    "map": "no",
+    "opacity": 0.2,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 14.37,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "InstancedMesh×44",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "yes",
+    "opacity": 0.11,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.71,
+    "visible": true,
+    "renderOrder": 2
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 0.45,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.22,
+    "radius": 0,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "yes",
+    "opacity": 0.234,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 49.5,
+    "visible": true,
+    "renderOrder": 3
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "yes",
+    "opacity": 0.13,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 49.5,
+    "visible": true,
+    "renderOrder": 3
+   },
+   {
+    "type": "InstancedMesh×18",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "yes",
+    "opacity": 0.03,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.71,
+    "visible": true,
+    "renderOrder": 4
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.5,
+    "radius": 21.26,
+    "visible": false,
+    "renderOrder": 0
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.42,
+    "radius": 0.84,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "InstancedMesh×29",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.71,
+    "visible": true,
+    "renderOrder": 1
+   },
+   {
+    "type": "InstancedMesh×28",
+    "name": "",
+    "material": "MeshStandardMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Normal",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.71,
+    "visible": true,
+    "renderOrder": 1
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "no",
+    "opacity": 0.55,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 2.5,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.8,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.1,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.9,
+    "radius": 0,
+    "visible": false,
+    "renderOrder": 0
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "no",
+    "opacity": 0.55,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 2.5,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0.8,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.1,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 0.35,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.9,
+    "radius": 0,
+    "visible": false,
+    "renderOrder": 0
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "Sprite",
+    "name": "",
+    "material": "SpriteMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": false,
+    "fog": false,
+    "radius": 0.78,
+    "visible": false,
+    "renderOrder": 20
+   },
+   {
+    "type": "InstancedMesh×40",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "radius": 0.71,
+    "visible": false,
+    "renderOrder": 1
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 1.24,
+    "visible": false,
+    "renderOrder": 5
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 1.24,
+    "visible": false,
+    "renderOrder": 5
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 1.24,
+    "visible": false,
+    "renderOrder": 5
+   },
+   {
+    "type": "Mesh",
+    "name": "",
+    "material": "MeshBasicMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": false,
+    "radius": 1.24,
+    "visible": false,
+    "renderOrder": 5
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 0,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.09,
+    "radius": 16.03,
+    "visible": false,
+    "renderOrder": 0
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 0.34,
+    "radius": 36.91,
+    "visible": true,
+    "renderOrder": 0
+   },
+   {
+    "type": "Points",
+    "name": "",
+    "material": "PointsMaterial",
+    "map": "yes",
+    "opacity": 1,
+    "blending": "Additive",
+    "depthWrite": false,
+    "depthTest": true,
+    "fog": true,
+    "pointSize": 2.4,
+    "radius": 36.91,
+    "visible": true,
+    "renderOrder": 0
+   }
+  ]
+ }
+}

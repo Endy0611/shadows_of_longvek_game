@@ -1,0 +1,26 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# test runs
+test-results/
+playwright-report/
+blob-report/
+
+# Vercel local link (per-machine)
+.vercel/
+
+# tool caches / editor
+.impeccable/
+.DS_Store
+Thumbs.db
+*.log
+
+# local secrets (none are used today; keep it that way)
+.env
+.env.*
+!.env.example
+
+# the visual-comfort audit captures are ~60 MB of PNGs: regenerate with `npm run shots:fx`
+# (the numbers in screenshots/fx-audit/*/audit.json are kept)
+screenshots/fx-audit/**/*.png

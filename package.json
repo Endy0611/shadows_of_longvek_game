@@ -1,0 +1,32 @@
+{
+  "name": "shadows-of-longvek",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Shadows of Longvek (ស្រមោលលង្វែក) — first-person Khmer atmospheric horror & stealth",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tests",
+    "test": "vitest run",
+    "test:e2e": "playwright test --project=e2e",
+    "shots": "playwright test --project=beauty",
+    "review:khmer": "node scripts/review-khmer.mjs",
+    "shots:fx": "playwright test --project=fx"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.20.7",
+    "@types/three": "^0.187.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

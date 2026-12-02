@@ -1,0 +1,860 @@
+{
+ "spawn-courtyard": {
+  "clean": {
+   "center": {
+    "mean": 47.85601907687502,
+    "std": 40.75422221762385
+   },
+   "calls": 345,
+   "triangles": 315929
+  },
+  "cinematic-all-on": {
+   "center": {
+    "mean": 53.69278239874163,
+    "std": 40.54629125492549
+   },
+   "calls": 345,
+   "triangles": 316011
+  },
+  "cinematic-no-grain": {
+   "center": {
+    "mean": 52.51276048637589,
+    "std": 41.836820200394286
+   },
+   "calls": 345,
+   "triangles": 316011
+  },
+  "cinematic-no-vignette": {
+   "center": {
+    "mean": 55.52631629960618,
+    "std": 42.135874464768634
+   },
+   "calls": 345,
+   "triangles": 316011
+  },
+  "cinematic-no-chromatic": {
+   "center": {
+    "mean": 54.36297414005322,
+    "std": 41.25819420360893
+   },
+   "calls": 345,
+   "triangles": 316011
+  },
+  "cinematic-no-bloom": {
+   "center": {
+    "mean": 44.181012519644995,
+    "std": 37.98925638858822
+   },
+   "calls": 332,
+   "triangles": 315998
+  },
+  "cinematic-no-fog": {
+   "center": {
+    "mean": 54.85416922449598,
+    "std": 42.511965322424764
+   },
+   "calls": 345,
+   "triangles": 316011
+  },
+  "cinematic-no-mist": {
+   "center": {
+    "mean": 53.64008881016034,
+    "std": 43.29015817247448
+   },
+   "calls": 340,
+   "triangles": 315865
+  },
+  "cinematic-no-particles": {
+   "center": {
+    "mean": 55.650991377034565,
+    "std": 42.5439100700854
+   },
+   "calls": 341,
+   "triangles": 315915
+  },
+  "cinematic-no-grade": {
+   "center": {
+    "mean": 43.10042913410754,
+    "std": 43.82908565236574
+   },
+   "calls": 345,
+   "triangles": 316011
+  },
+  "cinematic-no-lens": {
+   "center": {
+    "mean": 53.900438675338904,
+    "std": 40.911971735697946
+   },
+   "calls": 345,
+   "triangles": 316011
+  },
+  "cinematic-no-dither": {
+   "center": {
+    "mean": 56.89784821446089,
+    "std": 43.337523039123425
+   },
+   "calls": 345,
+   "triangles": 316011
+  },
+  "fx-off": {
+   "center": {
+    "mean": 26.88495043209285,
+    "std": 41.85341822482398
+   },
+   "calls": 323,
+   "triangles": 315756
+  }
+ },
+ "kuti-interior": {
+  "clean": {
+   "center": {
+    "mean": 57.455423059253484,
+    "std": 38.87278401784966
+   },
+   "calls": 204,
+   "triangles": 252829
+  },
+  "cinematic-all-on": {
+   "center": {
+    "mean": 59.05246211646144,
+    "std": 39.48623285943698
+   },
+   "calls": 204,
+   "triangles": 252911
+  },
+  "cinematic-no-grain": {
+   "center": {
+    "mean": 59.17617376799004,
+    "std": 41.69451546048099
+   },
+   "calls": 204,
+   "triangles": 252911
+  },
+  "cinematic-no-vignette": {
+   "center": {
+    "mean": 57.534738249148695,
+    "std": 39.68451862420149
+   },
+   "calls": 204,
+   "triangles": 252911
+  },
+  "cinematic-no-chromatic": {
+   "center": {
+    "mean": 55.547191249167724,
+    "std": 39.15019255350196
+   },
+   "calls": 204,
+   "triangles": 252911
+  },
+  "cinematic-no-bloom": {
+   "center": {
+    "mean": 48.75263047936447,
+    "std": 34.92354007704443
+   },
+   "calls": 191,
+   "triangles": 252898
+  },
+  "cinematic-no-fog": {
+   "center": {
+    "mean": 52.64468399273355,
+    "std": 38.189324008173614
+   },
+   "calls": 204,
+   "triangles": 252911
+  },
+  "cinematic-no-mist": {
+   "center": {
+    "mean": 55.931625444224615,
+    "std": 41.01435005255744
+   },
+   "calls": 199,
+   "triangles": 252765
+  },
+  "cinematic-no-particles": {
+   "center": {
+    "mean": 54.12427648899668,
+    "std": 39.87164629155174
+   },
+   "calls": 200,
+   "triangles": 252815
+  },
+  "cinematic-no-grade": {
+   "center": {
+    "mean": 42.893346083189854,
+    "std": 40.54644094753957
+   },
+   "calls": 204,
+   "triangles": 252911
+  },
+  "cinematic-no-lens": {
+   "center": {
+    "mean": 56.04781719216369,
+    "std": 41.11590716349563
+   },
+   "calls": 204,
+   "triangles": 252911
+  },
+  "cinematic-no-dither": {
+   "center": {
+    "mean": 53.78888212115494,
+    "std": 39.61573488034198
+   },
+   "calls": 204,
+   "triangles": 252911
+  },
+  "fx-off": {
+   "center": {
+    "mean": 36.443473663670254,
+    "std": 37.58775531005403
+   },
+   "calls": 182,
+   "triangles": 252656
+  }
+ },
+ "vihara-steps": {
+  "clean": {
+   "center": {
+    "mean": 32.27795133202009,
+    "std": 39.817658087565604
+   },
+   "calls": 319,
+   "triangles": 350167
+  },
+  "cinematic-all-on": {
+   "center": {
+    "mean": 36.667134674541806,
+    "std": 41.624920170661575
+   },
+   "calls": 319,
+   "triangles": 350249
+  },
+  "cinematic-no-grain": {
+   "center": {
+    "mean": 36.86420352767361,
+    "std": 44.14818177491371
+   },
+   "calls": 319,
+   "triangles": 350249
+  },
+  "cinematic-no-vignette": {
+   "center": {
+    "mean": 35.713276059947624,
+    "std": 40.93208275600831
+   },
+   "calls": 319,
+   "triangles": 350249
+  },
+  "cinematic-no-chromatic": {
+   "center": {
+    "mean": 36.4926882796963,
+    "std": 41.65988625718525
+   },
+   "calls": 319,
+   "triangles": 350249
+  },
+  "cinematic-no-bloom": {
+   "center": {
+    "mean": 29.757818609628607,
+    "std": 35.75576357368134
+   },
+   "calls": 306,
+   "triangles": 350236
+  },
+  "cinematic-no-fog": {
+   "center": {
+    "mean": 39.260508117720306,
+    "std": 43.856043446623666
+   },
+   "calls": 320,
+   "triangles": 350261
+  },
+  "cinematic-no-mist": {
+   "center": {
+    "mean": 39.2708257885215,
+    "std": 44.26200527366034
+   },
+   "calls": 315,
+   "triangles": 350115
+  },
+  "cinematic-no-particles": {
+   "center": {
+    "mean": 37.1143063975868,
+    "std": 42.11743714107324
+   },
+   "calls": 316,
+   "triangles": 350165
+  },
+  "cinematic-no-grade": {
+   "center": {
+    "mean": 28.87036362919309,
+    "std": 43.97084602898528
+   },
+   "calls": 319,
+   "triangles": 350249
+  },
+  "cinematic-no-lens": {
+   "center": {
+    "mean": 35.95030366228926,
+    "std": 41.062766562738794
+   },
+   "calls": 319,
+   "triangles": 350249
+  },
+  "cinematic-no-dither": {
+   "center": {
+    "mean": 36.22252286302789,
+    "std": 41.47855660835373
+   },
+   "calls": 319,
+   "triangles": 350249
+  },
+  "fx-off": {
+   "center": {
+    "mean": 17.836500638775863,
+    "std": 36.1024530443237
+   },
+   "calls": 297,
+   "triangles": 349994
+  }
+ },
+ "dom": {
+  "fullViewport": [
+   {
+    "element": "div#app",
+    "position": "fixed",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none"
+   },
+   {
+    "element": "div#ui-root",
+    "position": "fixed",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none"
+   },
+   {
+    "element": "div.hud",
+    "position": "fixed",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none"
+   },
+   {
+    "element": "div.hud-vignette",
+    "position": "absolute",
+    "opacity": "1",
+    "mixBlendMode": "normal",
+    "backdropFilter": "none",
+    "filter": "none",
+    "animation": "none"
+   }
+  ],
+  "canvasChain": [
+   {
+    "element": "canvas",
+    "filter": "none",
+    "backdropFilter": "none",
+    "opacity": "1"
+   },
+   {
+    "element": "div#app",
+    "filter": "none",
+    "backdropFilter": "none",
+    "opacity": "1"
+   },
+   {
+    "element": "body",
+    "filter": "none",
+    "backdropFilter": "none",
+    "opacity": "1"
+   },
+   {
+    "element": "html.fx-nofilter",
+    "filter": "none",
+    "backdropFilter": "none",
+    "opacity": "1"
+   }
+  ]
+ },
+ "webgl": {
+  "camera": {
+   "near": 0.15,
+   "far": 90,
+   "fov": 75
+  },
+  "renderer": {
+   "pixelRatio": 1,
+   "devicePixelRatio": 1,
+   "toneMappingExposure": 1.05,
+   "shadowMapType": 1,
+   "maxAnisotropy": 16
+  },
+  "fogDensity": 0.031,
+  "transparentObjects": [
+   {
+    "type": "Mesh",
+    "material": "MeshBasicMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": false,
+    "opacity": 0.35,
+    "radius": 0.1,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshBasicMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": false,
+    "opacity": 0.71,
+    "radius": 0.1,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": false,
+    "opacity": 1,
+    "radius": 0.6,
+    "nearFade": "none",
+    "count": 2
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": false,
+    "opacity": 0.35,
+    "radius": 0.3,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Points",
+    "material": "PointsMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 1,
+    "pointSize": 0.035,
+    "radius": 0,
+    "nearFade": "softnear-0.6-1.2-8",
+    "count": 1
+   },
+   {
+    "type": "Points",
+    "material": "PointsMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.35,
+    "pointSize": 0.022,
+    "radius": 3.5,
+    "nearFade": "softnear-1-2.2-5",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": true,
+    "fog": true,
+    "opacity": 1,
+    "radius": 0.2,
+    "nearFade": "none",
+    "count": 2
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": true,
+    "fog": true,
+    "opacity": 1,
+    "radius": 0.3,
+    "nearFade": "none",
+    "count": 3
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": true,
+    "fog": true,
+    "opacity": 0.94,
+    "radius": 0.9,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": true,
+    "fog": true,
+    "opacity": 1,
+    "radius": 0.4,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": true,
+    "fog": true,
+    "opacity": 0.9,
+    "radius": 0.9,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": true,
+    "fog": true,
+    "opacity": 1,
+    "radius": 0.1,
+    "nearFade": "none",
+    "count": 2
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshBasicMaterial",
+    "blending": "Normal",
+    "depthWrite": true,
+    "fog": true,
+    "opacity": 1,
+    "radius": 0.1,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshBasicMaterial",
+    "blending": "Normal",
+    "depthWrite": true,
+    "fog": true,
+    "opacity": 1,
+    "radius": 0,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": true,
+    "fog": true,
+    "opacity": 1,
+    "radius": 0.8,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": false,
+    "opacity": 0.85,
+    "radius": 0.1,
+    "nearFade": "none",
+    "count": 2
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.08,
+    "radius": 2,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.5,
+    "radius": 0.8,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.6,
+    "radius": 1,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.26,
+    "radius": 1.1,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 1,
+    "radius": 0.7,
+    "nearFade": "none",
+    "count": 3
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.5,
+    "radius": 0.6,
+    "nearFade": "none",
+    "count": 3
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.18,
+    "radius": 2.1,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.2,
+    "radius": 1.4,
+    "nearFade": "none",
+    "count": 2
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.9,
+    "radius": 0.1,
+    "nearFade": "none",
+    "count": 2
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.35,
+    "radius": 0.4,
+    "nearFade": "none",
+    "count": 8
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.25,
+    "radius": 0.4,
+    "nearFade": "none",
+    "count": 5
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.35,
+    "radius": 0.2,
+    "nearFade": "none",
+    "count": 8
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.8,
+    "radius": 0.1,
+    "nearFade": "none",
+    "count": 8
+   },
+   {
+    "type": "Sprite",
+    "material": "SpriteMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.3,
+    "radius": 0.4,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.2,
+    "radius": 14.4,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "InstancedMesh",
+    "material": "MeshBasicMaterial",
+    "blending": "Normal",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.07,
+    "radius": 0.7,
+    "nearFade": "softnear-1.5-5-0",
+    "count": 1
+   },
+   {
+    "type": "Points",
+    "material": "PointsMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.45,
+    "pointSize": 0.13,
+    "radius": 0,
+    "nearFade": "softnear-1-3.5-10",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshBasicMaterial",
+    "blending": "Normal",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.09,
+    "radius": 49.5,
+    "nearFade": "softnear-1.5-6-0",
+    "count": 1
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshBasicMaterial",
+    "blending": "Normal",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.05,
+    "radius": 49.5,
+    "nearFade": "softnear-1.5-6-0",
+    "count": 1
+   },
+   {
+    "type": "InstancedMesh",
+    "material": "MeshBasicMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.02,
+    "radius": 0.7,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Points",
+    "material": "PointsMaterial",
+    "blending": "Normal",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 1,
+    "pointSize": 0.42,
+    "radius": 0.8,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "InstancedMesh",
+    "material": "MeshStandardMaterial",
+    "blending": "Normal",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 1,
+    "radius": 0.7,
+    "nearFade": "none",
+    "count": 2
+   },
+   {
+    "type": "Mesh",
+    "material": "MeshBasicMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 0.55,
+    "radius": 2.5,
+    "nearFade": "none",
+    "count": 2
+   },
+   {
+    "type": "Points",
+    "material": "PointsMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 1,
+    "pointSize": 0.34,
+    "radius": 36.9,
+    "nearFade": "none",
+    "count": 1
+   },
+   {
+    "type": "Points",
+    "material": "PointsMaterial",
+    "blending": "Additive",
+    "depthWrite": false,
+    "fog": true,
+    "opacity": 1,
+    "pointSize": 2.4,
+    "radius": 36.9,
+    "nearFade": "none",
+    "count": 1
+   }
+  ]
+ }
+}
